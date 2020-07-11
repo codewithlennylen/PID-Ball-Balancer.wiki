@@ -19,3 +19,4 @@ After some time of thinking, I came up with the following proposed changes/modif
 * Use a bigger spherical object - since I didn't have any other ping-pong balls, I thought of using household items such as potatoes, onions & tomatoes. This would hypothetically solve my first problem since the ultrasonic waves would have a larger surface to reflect on.
 * Changing the mechanism that attaches the Servo and the Arm/Lever/Beam - This was the only solution that would work for the second issue; Furthermore, I made the linkage stronger so as to enable the contraption withstand heavier spherical objects such as onions.
 * Using a 'clean' 5V power supply would, in my opinion, be the solution to the jerky movement of the servo.
+* _At this point, I am also considering revisiting the code; maybe some of these problems are software-related!?_
