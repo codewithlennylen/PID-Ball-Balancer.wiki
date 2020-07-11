@@ -13,7 +13,9 @@ As expected, any kind of project usually has some technical issues/glitches/bugs
 The following are the immediate problems I discovered:
 * The Ultrasonic Sensor was recording inconsistent readings - I reasoned that maybe the ping-pong ball was too small such that the ultrasonic waves were being reflected irregularly on the ball's surface
 * The lever/arm 'struggled' at times to move (oscillate) - I clearly observed that the mechanism I used to attach the Servo to the Arm was the cause.
+* The Servo was 'jerky' i.e the servo's movement was not smooth at all! - Maybe the power supply is 'dirty'?
 
 After some time of thinking, I came up with the following proposed changes/modifications to improve the system's performance:
-* Use a bigger spherical object - since I didn't have any other ping-pong balls, I thought of using household items such as onions & tomatoes. This would hypothetically solve my first problem since the ultrasonic waves would have a larger surface to reflect on.
+* Use a bigger spherical object - since I didn't have any other ping-pong balls, I thought of using household items such as potatoes, onions & tomatoes. This would hypothetically solve my first problem since the ultrasonic waves would have a larger surface to reflect on.
 * Changing the mechanism that attaches the Servo and the Arm/Lever/Beam - This was the only solution that would work for the second issue; Furthermore, I made the linkage stronger so as to enable the contraption withstand heavier spherical objects such as onions.
+* Using a 'clean' 5V power supply would, in my opinion, be the solution to the jerky movement of the servo.
