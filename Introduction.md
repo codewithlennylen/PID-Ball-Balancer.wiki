@@ -20,3 +20,9 @@ After some time of thinking, I came up with the following proposed changes/modif
 * Changing the mechanism that attaches the Servo and the Arm/Lever/Beam - This was the only solution that would work for the second issue; Furthermore, I made the linkage stronger so as to enable the contraption withstand heavier spherical objects such as onions.
 * Using a 'clean' 5V power supply would, in my opinion, be the solution to the jerky movement of the servo.
 * _At this point, I am also considering revisiting the code; maybe some of these problems are software-related!?_
+
+***
+
+## This Project Has Been Postponed Until Further Notice!
+I couldn't get the Ultrasonic Sensor to work as it should and therefore the project cannot proceed.
+Until I get my hands on a better distance sensor, this project is PAUSED
