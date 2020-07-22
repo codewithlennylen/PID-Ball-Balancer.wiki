@@ -25,4 +25,4 @@ After some time of thinking, I came up with the following proposed changes/modif
 
 ## This Project Has Been Postponed Until Further Notice!
 I couldn't get the Ultrasonic Sensor to work as it should and therefore the project cannot proceed.
-Until I get my hands on a better distance sensor, this project is PAUSED
+Until I get my hands on a better proximity sensor (or a better way of implementing feedback), this project is PAUSED
